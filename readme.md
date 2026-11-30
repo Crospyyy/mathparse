@@ -59,6 +59,10 @@ To open the calculator window, press the selected shortcut. To minimize the wind
 outside the window. If you want to keep the window open, open the context menu by right-clicking on an
 empty area of the window and selecting 'Pin the window'.
 
+**Performing Calculations**\
+Just type in some calculation like `1*2+3` and the result will show up below the input.\
+This calculator also has some build in functions which you can find in the 'Defined Symbols'-Tab. To call a function, you can use the syntax `fun_123(param1, param2, param3)`.
+
 **Defining Symbols**\
 You can define two types of symbols: variables and functions.
 
