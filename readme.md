@@ -6,7 +6,7 @@ This is a calculator intended to provide quick and accurate answers to simple ev
 
 ## Option 1: Install
 
-Install the programm using one of the pre-build packages from the [latest release](https://github.com/Crospyyy/mathparse/releases/latest).
+Install the program using one of the pre-built packages from the [latest release](https://github.com/Crospyyy/mathparse/releases/latest).
 
 ## Option 2: Build yourself
 
@@ -14,15 +14,15 @@ Install the programm using one of the pre-build packages from the [latest releas
 
 - Rust (https://rustup.rs/)
 - Windows Bundling Tools
-  - Wix Toolset 3 (https://github.com/wixtoolset/wix3/releases)
+  - WiX Toolset 3 (https://github.com/wixtoolset/wix3/releases)
   - cargo-wix (https://crates.io/crates/cargo-wix)
-- Fedora Bundling Tools
+- Linux RPM Bundling Tools
   - cargo-generate-rpm (https://crates.io/crates/cargo-generate-rpm)
 
-### Option 1: Run without installation
+### Run without installation
 
 > [!WARNING]
-> Directly running the binary produced by `cargo build` on Linux might cause the keyboard shortcuts to not work. To fix this, you can install the binary as an application on your computer using for example a '.rpm' file.
+> Directly running the binary produced by `cargo build` on Linux might cause the keyboard shortcuts to not work. To fix this, you can install the binary as an application on your computer using, for example, a '.rpm' file.
 
 ```sh
 # Build the binary
@@ -35,24 +35,24 @@ cargo build --locked --package quickmafs --release
 ./target/release/quickmafs
 ```
 
-### Option 2: Build Package and Install
+### Build Package and Install
 
 > [!NOTE]
-> This is the recomended way to run the program since it ensures the right environment for the calculator shortcuts to work properly.
+> This is the recommended way to run the program, since it ensures the right environment for the calculator shortcuts to work properly.
 
 ```sh
 # Windows
 .\package-as-msi.ps1
 
 # Linux
-.\package-as-rpm.sh
+./package-as-rpm.sh
 ```
 
 # How to Use
 
 By default, the calculator window will be minimized and (in release mode) no icon will be visible in the taskbar.
-To open the calculator window, press ALT+SPACE. To minimize the Window again, press ESC or click somewhere
-outside the window. If you want to keep the window open, open the context menu by right-clicking somewhere on an
+To open the calculator window, press ALT+SPACE. To minimize the window again, press ESC or click somewhere
+outside the window. If you want to keep the window open, open the context menu by right-clicking on an
 empty area of the window and selecting 'Pin the window'.
 
 **Rounding**\
@@ -63,9 +63,9 @@ top right and inputting the desired value. The rounding is measured in significa
 You can define two types of symbols: variables and functions.
 
 - Variables: `var_123 = ...`
-- Functions: `fun_123(param1, param2, param2) = ...`
+- Functions: `fun_123(param1, param2, param3) = ...`
 
-These symbols will remain in available until 'Clear Symbols' is pressed.
+These symbols will remain available until 'Clear Symbols' is pressed.
 Clearing the history does not clear the defined symbols.
 
 # Limitations
@@ -78,6 +78,5 @@ Whenever possible, calculations are performed using rational numbers.
 This enables exact results with no rounding errors.
 (The final _displayed_ result will be rounded to the specified number of significant digits.)
 In cases where it is not possible to use rationals, the calculator falls back
-to using large floating point numbers. You can observe this whenever the result
-includes something like '(1024-bit precision)'. The chosen size of the floating
-point numbers means that in almost all cases, the result will still be accurate.
+to using large floating-point numbers. You can observe this whenever the result
+includes something like '(1024-bit precision)'. The chosen size of the floating-point numbers means that in almost all cases, the result will still be accurate.
