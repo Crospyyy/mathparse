@@ -38,7 +38,7 @@ cargo build --locked --package quickmafs --release
 ### Build Package and Install
 
 > [!NOTE]
-> This is the recommended way to run the program, since it ensures the right environment for the calculator shortcuts to work properly.
+> This is the recommended way to run the program, as it ensures the right environment for the calculator shortcuts to work properly.
 
 ```sh
 # Windows
@@ -50,14 +50,14 @@ cargo build --locked --package quickmafs --release
 
 # How to Use
 
-By default, the calculator window will be minimized and (in release mode) no icon will be visible in the taskbar.
-To open the calculator window, press ALT+SPACE. To minimize the window again, press ESC or click somewhere
+> [!NOTE]
+> On Linux, when first starting the calculator, you will be prompted to select a shortcut to use to open up the calculator.\
+> On Windows this is not necessary and ALT+SPACE is automatically selected as the shortcut.
+
+By default, the calculator window will be minimized and no icon will be visible in the taskbar.
+To open the calculator window, press the selected shortcut. To minimize the window again, press ESC or click somewhere
 outside the window. If you want to keep the window open, open the context menu by right-clicking on an
 empty area of the window and selecting 'Pin the window'.
-
-**Rounding**\
-You can change the rounding of the displayed number by opening the corresponding menu using the gear icon at the
-top right and inputting the desired value. The rounding is measured in significant digits.
 
 **Defining Symbols**\
 You can define two types of symbols: variables and functions.
@@ -67,6 +67,10 @@ You can define two types of symbols: variables and functions.
 
 These symbols will remain available until 'Clear Symbols' is pressed.
 Clearing the history does not clear the defined symbols.
+
+**Rounding**\
+You can change the rounding of the displayed number by opening the corresponding menu using the gear icon at the
+top right and inputting the desired value. The rounding is measured in significant digits.
 
 # Limitations
 
