@@ -144,7 +144,7 @@
                         <Shortcut
                             Id='quickmafsStartMenuShortcut'
                             Name='Quickmafs'
-                            Description='An intuitive and quick calculator.'
+                            Description='A quick and intuitive calculator.'
                             Target='[Bin]quickmafs.exe'
                             Icon='ProductICO'
                             WorkingDirectory='APPLICATIONFOLDER'/>

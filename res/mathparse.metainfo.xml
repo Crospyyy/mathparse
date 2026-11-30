@@ -5,14 +5,14 @@
     <pkgname>quickmafs</pkgname>
 
     <name>Quickmafs</name>
-    <summary>An intuitive and quick calculator</summary>
+    <summary>A quick and intuitive calculator</summary>
 
     <metadata_license>MIT</metadata_license>
     <project_license>GPL-3.0-or-later</project_license>
 
     <description>
         <p>
-            An intuitive and quick calculator.
+            A quick and intuitive calculator.
         </p>
     </description>
 

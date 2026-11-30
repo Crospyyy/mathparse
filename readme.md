@@ -1,6 +1,6 @@
 # The Project
 
-This is a calculator intended to provide quick and accurate answers to simple everyday tasks.
+This is a calculator intended to provide quick and accurate results for simple everyday tasks.
 
 # How to Run
 
@@ -61,7 +61,7 @@ empty area of the window and selecting 'Pin the window'.
 
 **Performing Calculations**\
 Just type in some calculation like `1*2+3` and the result will show up below the input.\
-This calculator also has some build in functions which you can find in the 'Defined Symbols'-Tab. To call a function, you can use the syntax `fun_123(param1, param2, param3)`.
+This calculator also has some built-in functions which you can find in the 'Defined Symbols' tab. To call a function, you can use the syntax `fun_123(param1, param2, param3)`.
 
 **Defining Symbols**\
 You can define two types of symbols: variables and functions.

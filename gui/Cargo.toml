@@ -25,7 +25,7 @@ x11rb = "0.13"
 
 [package.metadata.generate-rpm]
 name = "quickmafs"
-description = "An intuitive and quick calculator."
+description = "A quick and intuitive calculator."
 license = "GPL-3.0-or-later"
 assets = [
     { source = "../target/release/quickmafs", dest = "/usr/bin/io.github.crospyyy.mathparse", mode = "755" },
