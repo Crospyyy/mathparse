@@ -1,26 +1,54 @@
-### The Project
+# The Project
 
 This is a calculator intended to provide quick and accurate answers to simple everyday tasks.
 
-### How to Run
+# How to Run
 
-To start the calculator, run one of the following commands:
+## Option 1: Install
 
-**Release** (recommended for actual use)
-```pwsh
-cd ./gui; cargo run --release
+Install the programm using one of the pre-build packages from the [latest release](https://github.com/Crospyyy/mathparse/releases/latest).
+
+## Option 2: Build yourself
+
+### Required Software
+
+- Rust (https://rustup.rs/)
+- Windows Bundling Tools
+  - Wix Toolset 3 (https://github.com/wixtoolset/wix3/releases)
+  - cargo-wix (https://crates.io/crates/cargo-wix)
+- Fedora Bundling Tools
+  - cargo-generate-rpm (https://crates.io/crates/cargo-generate-rpm)
+
+### Option 1: Run without installation
+
+> [!WARNING]
+> Directly running the binary produced by `cargo build` on Linux might cause the keyboard shortcuts to not work. To fix this, you can install the binary as an application on your computer using for example a '.rpm' file.
+
+```sh
+# Build the binary
+cargo build --locked --package quickmafs --release
+
+# Run the binary
+# - Windows:
+.\target\release\quickmafs.exe
+# - Linux:
+./target/release/quickmafs
 ```
 
-**Debug**
-```pwsh
-cd ./gui; cargo run
+### Option 2: Build Package and Install
+
+> [!NOTE]
+> This is the recomended way to run the program since it ensures the right environment for the calculator shortcuts to work properly.
+
+```sh
+# Windows
+.\package-as-msi.ps1
+
+# Linux
+.\package-as-rpm.sh
 ```
 
-These commands compile the project and run the executable
-- `./gui/target/release/gui.exe` in release or
-- `./gui/target/debug/gui.exe` in debug mode.
-
-### How to Use
+# How to Use
 
 By default, the calculator window will be minimized and (in release mode) no icon will be visible in the taskbar.
 To open the calculator window, press ALT+SPACE. To minimize the Window again, press ESC or click somewhere
@@ -33,19 +61,18 @@ top right and inputting the desired value. The rounding is measured in significa
 
 **Defining Symbols**\
 You can define two types of symbols: variables and functions.
+
 - Variables: `var_123 = ...`
 - Functions: `fun_123(param1, param2, param2) = ...`
 
 These symbols will remain in available until 'Clear Symbols' is pressed.
 Clearing the history does not clear the defined symbols.
 
-### Limitations
+# Limitations
 
-- This project currently only works on Windows.
 - Using large exponents somewhere in the formula _might_ cause the calculator to freeze up.
-- When confronted with unusual text input, the calculator might suddenly decide to terminate.
 
-### Internal Calculation Logic
+# Internal Calculation Logic
 
 Whenever possible, calculations are performed using rational numbers.
 This enables exact results with no rounding errors.
