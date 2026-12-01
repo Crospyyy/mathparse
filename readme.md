@@ -2,6 +2,8 @@
 
 This is a calculator intended to provide quick and accurate results for simple everyday tasks.
 
+<img width="960" height="700" alt="mathparse" src="https://github.com/user-attachments/assets/432977e9-666a-4b57-8806-32a7e0a4f746" />
+
 # How to Run
 
 ## Option 1: Install
