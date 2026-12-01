@@ -44,23 +44,23 @@ cargo build --locked --package quickmafs --release
 
 #### Windows
 
-Build the Application and Create the Bundle:
+Build the application and create the bundle:
 
 ```sh
 .\package-as-msi.ps1
 ```
 
-Install the Application using the `.msi` file in `target\wix`.
+Install the application using the `.msi` file in `target\wix`.
 
 #### Linux
 
-Build the Application and Create the Bundle:
+Build the application and create the bundle:
 
 ```sh
 ./package-as-rpm.sh
 ```
 
-Install the Application using the `.rpm` file in `target/generate-rpm`.
+Install the application using the `.rpm` file in `target/generate-rpm`.
 
 # How to Use
 
