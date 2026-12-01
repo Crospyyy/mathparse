@@ -55,7 +55,7 @@ cargo build --locked --package quickmafs --release
 > On Windows this is not necessary and ALT+SPACE is automatically selected as the shortcut.
 
 By default, the calculator window will be minimized and no icon will be visible in the taskbar.
-To open the calculator window, press the selected shortcut. To minimize the window again, press ESC or click somewhere
+To open the calculator window, press the selected shortcut. To minimize the window again, press ESC twice or click somewhere
 outside the window. If you want to keep the window open, open the context menu by right-clicking on an
 empty area of the window and selecting 'Pin the window'.
 
@@ -69,7 +69,7 @@ You can define two types of symbols: variables and functions.
 - Variables: `var_123 = ...`
 - Functions: `fun_123(param1, param2, param3) = ...`
 
-These symbols will remain available until 'Clear Symbols' is pressed.
+These symbols will remain available until 'Clear Symbols' is pressed or the application is closed.
 Clearing the history does not clear the defined symbols.
 
 **Rounding**\
