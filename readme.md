@@ -42,13 +42,25 @@ cargo build --locked --package quickmafs --release
 > [!NOTE]
 > This is the recommended way to run the program, as it ensures the right environment for the calculator shortcuts to work properly.
 
-```sh
-# Windows
-.\package-as-msi.ps1
+#### Windows
 
-# Linux
+Build the Application and Create the Bundle:
+
+```sh
+.\package-as-msi.ps1
+```
+
+Install the Application using the `.msi` file in `target\wix`.
+
+#### Linux
+
+Build the Application and Create the Bundle:
+
+```sh
 ./package-as-rpm.sh
 ```
+
+Install the Application using the `.rpm` file in `target/generate-rpm`.
 
 # How to Use
 
